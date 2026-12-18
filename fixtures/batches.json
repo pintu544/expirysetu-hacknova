@@ -1,0 +1,17 @@
+{
+  "contract": {
+    "synthetic": true,
+    "referenceDate": "2026-12-18",
+    "expirySemantics": "Fixture expiry dates are integer day offsets from the current UTC calendar date, recalculated when the dashboard mounts so the demo always includes upcoming and expired stock. referenceDate is only the stable server-render and hydration anchor.",
+    "refreshSemantics": "The dashboard loads these stable fixture IDs once per browser session. Added batches live in memory for the current page session and are never written over fixtures. Reload restores the fixture set.",
+    "valueBasis": "Illustrative purchase value in INR per unit multiplied by remaining quantity."
+  },
+  "batches": [
+    { "id": "SYN-001", "medicine": "Paracetamol 500 mg", "brand": "Jan Aushadhi", "batch": "PCM-2409-A", "expiryOffsetDays": -1, "quantity": 24, "unitCost": 1.2 },
+    { "id": "SYN-002", "medicine": "Cetirizine 10 mg", "brand": "Cipla", "batch": "CTZ-2501-C", "expiryOffsetDays": 15, "quantity": 18, "unitCost": 2.8 },
+    { "id": "SYN-003", "medicine": "ORS sachet", "brand": "Electral", "batch": "ORS-2502-F", "expiryOffsetDays": 42, "quantity": 36, "unitCost": 18, "discountPermitted": true },
+    { "id": "SYN-004", "medicine": "Amoxicillin 250 mg", "brand": "Alkem", "batch": "AMX-2505-B", "expiryOffsetDays": 60, "quantity": 12, "unitCost": 6.5 },
+    { "id": "SYN-005", "medicine": "Vitamin C 500 mg", "brand": "Limcee", "batch": "VTC-2504-D", "expiryOffsetDays": 74, "quantity": 28, "unitCost": 3.6 },
+    { "id": "SYN-006", "medicine": "Antacid tablets", "brand": "Digene", "batch": "ANT-2508-H", "expiryOffsetDays": 151, "quantity": 20, "unitCost": 4.1 }
+  ]
+}
